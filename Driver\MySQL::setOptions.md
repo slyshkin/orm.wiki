@@ -1,7 +1,7 @@
 Set PDO connection options.
 
 ```php
-setOptions(array $options)
+void setOptions(array $options)
 ```
 
 # Examples
