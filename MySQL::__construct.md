@@ -1,8 +1,8 @@
 Create RsORM MySQL driver, wrapper of PDO class. Driver doesn`t extend PDO class, but initializes it by the first query execution.
 
 ```php
-__construct(string $host = null, int $port = null, string $user = null, string $pass = null,
-string$dbname = null)
+__construct(string $host = null, int $port = null, string $user = null,
+string $pass = null, string$dbname = null)
 ```
 
 # Examples
