@@ -1,7 +1,7 @@
 Execute select statement and return selected rows as result.
 
 ```php
-fetchAllAssoc(Statement\AbstractStatement $statement)
+array fetchAllAssoc(Statement\AbstractStatement $statement)
 ```
 
 # Examples
