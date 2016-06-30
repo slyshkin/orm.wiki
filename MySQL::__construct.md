@@ -20,5 +20,9 @@ try {
 ## With parameters
 
 ```php
-$driver = new Driver\MySQL("127.0.0.1", 1234, "root", "123456", "testdb");
+try {
+    $driver = new Driver\MySQL("127.0.0.1", 1234, "root", "123456", "testdb");
+} catch (\Exception $e) {
+    echo "Connection failed: {$e->getMessage()}";
+}
 ```
