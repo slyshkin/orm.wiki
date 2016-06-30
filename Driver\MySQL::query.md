@@ -8,6 +8,6 @@ query(Statement\AbstractStatement $statement)
 
 ```php
 $driver = new Driver\MySQL();
-$statement = Statement\Delete(...);
+$statement = new Statement\Delete(...);
 $driver->query($statement);
 ```
