@@ -1,4 +1,4 @@
-Set MySQL connection charset over PDO. Charset parameter should be Charset constant.
+Set MySQL connection charset over PDO. Charset parameter should be [[Charset constant|Driver\MySQL#charset-constants]].
 
 ```php
 setCharset(string $charset)
